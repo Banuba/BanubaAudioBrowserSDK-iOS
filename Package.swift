@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let banubaUtilsVersion: Version = "1.55.3"
-let banubaLicenseServicingVersion: Version = "1.55.3"
+let banubaUtilsVersion: Version = "0.55.3-appetize.0"
+let banubaLicenseServicingVersion: Version = "0.55.3-appetize.0"
 
 let package = Package(
   name: "BanubaAudioBrowserSDK",
@@ -25,8 +25,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BanubaAudioBrowserSDK",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaAudioBrowserSDK/1.55.3/BanubaAudioBrowserSDK-1.55.3.xcframework.zip",
-      checksum: "a503a04784a4300ef194e1a5d5949bbb3acc7882a97a065d4f18df64c20c75d8"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaAudioBrowserSDK/0.55.3-appetize.0/BanubaAudioBrowserSDK-0.55.3-appetize.0.xcframework.zip",
+      checksum: "78f84a2780f4e1decefdd75deb48359b36fc15d6dddd5857ce6c51c8164928e6"
     ),
     .target(
       name: "BanubaAudioBrowserSDKTarget",
